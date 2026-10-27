@@ -1,1 +1,2 @@
-Welcome to the lab-6 wiki!
+- [working agreements] (/.working-agreements)
+
